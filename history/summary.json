@@ -179,11 +179,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mc-map.kristn.co.uk.ico",
     "slug": "mc-map",
     "status": "down",
-    "uptime": "85.58%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "86.99%",
-    "uptimeYear": "85.58%",
+    "uptime": "85.55%",
+    "uptimeDay": "93.78%",
+    "uptimeWeek": "99.11%",
+    "uptimeMonth": "86.79%",
+    "uptimeYear": "85.55%",
     "time": 960,
     "timeDay": 801,
     "timeWeek": 743,
@@ -228,7 +228,7 @@
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 899,
-      "2026-12-15": 0
+      "2026-12-15": 90
     }
   }
 ]
